@@ -1,5 +1,5 @@
-<h1 align="center">⚡ NEON GRID // Sai Satya Pavan Charan ⚡</h1>
-<h3 align="center">Cyberpunk Builder · AI + Full Stack · India</h3>
+<h1 align="center">Sai Satya Pavan Charan </h1>
+<h3 align="center">AI + Full Stack · India</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=900&lines=Initializing+profile+matrix...;Designing+AI-powered+systems;Shipping+full-stack+products;Open+to+collaboration+on+impactful+projects" alt="Typing animation" />
